@@ -40,13 +40,15 @@ This is an educational experiment, **not** a food-safety assessment or laborator
 
 The detection score is not a food-safety probability. Brown peel alone does not prove spoilage. Comparing two different bananas does not measure mass loss over time.
 
-## 🚀 Use it in three steps
+## 🚀 Use it in four steps
 
 **1. Upload an image.** Choose a well-lit photo containing a banana.
 
 **2. Apply weight and color.** Enter the mass you measured. PeelLab analyzes colors from the image.
 
-**3. Observe.** Generate and download the scientific observation.
+**3. Manual safety inspection.** Check the fruit for spoilage signs.
+
+**4. Observe.** Generate and download the scientific observation.
 
 👉 **[Try PeelLab now](https://peellab-app.vercel.app)**
 
