@@ -31,6 +31,15 @@ This is an educational experiment, **not** a food-safety assessment or laborator
 | 📄 **Download** | Save the observation as a plain-text report. |
 | 🌿 **Animated welcome** | Farm-themed interactive intro with minimalist PeelLab branding. |
 
+## 🔍 Advanced AI Vision Lab
+
+- Actual banana bounding box and COCO-SSD detection score.
+- Color-coded segmentation and original sampled-pixel view.
+- Side-by-side fresh and old sample comparison, held temporarily in memory.
+- Manual spoilage checklist and conditional eating-suitability guidance in the downloadable report.
+
+The detection score is not a food-safety probability. Brown peel alone does not prove spoilage. Comparing two different bananas does not measure mass loss over time.
+
 ## 🚀 Use it in three steps
 
 **1. Upload an image.** Choose a well-lit photo containing a banana.
